@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Comparativa de Algoritmos de Ordenamiento</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="window">
+      <div class="window-header">
+        <div class="window-button red"></div>
+        <div class="window-button yellow"></div>
+        <div class="window-button green"></div>
+        <div class="window-title">
+          Comparativa de Algoritmos de Ordenamiento
+        </div>
+      </div>
+      <div class="window-content">
+        <div class="menus-container">
+          <!-- Menú desplegable para datasets -->
+          <div class="dropdown">
+            <button class="dropdown-btn">Datasets</button>
+            <div class="dropdown-content">
+              <button id="ordenadoBtn">Generar Datos Ordenados</button>
+              <button id="aleatorioBtn">Generar Datos Aleatorios</button>
+              <button id="inversoBtn">Generar Datos en Orden Inverso</button>
+              <button id="repetidosBtn">
+                Generar Datos con Elementos Repetidos
+              </button>
+            </div>
+          </div>
+          
+          <!-- Menú desplegable para algoritmos de ordenamiento -->
+          <div class="dropdown">
+            <button class="dropdown-btn">Algoritmos de Ordenamiento</button>
+            <div class="dropdown-content">
+              <button id="bubbleSortBtn">Bubble Sort</button>
+              <button id="selectionSortBtn">Selection Sort</button>
+              <button id="insertionSortBtn">Insertion Sort</button>
+              <button id="mergeSortBtn">Merge Sort</button>
+              <button id="quickSortBtn">Quick Sort</button>
+              <button id="heapSortBtn">Heap Sort</button>
+              <button id="countingSortBtn">Counting Sort</button>
+            </div>
+          </div>
+        </div>
+        <div class="upload-container">
+          <label for="csvInput">Cargar Dataset CSV:</label>
+          <input type="file" id="csvInput" accept=".csv" />
+          <button id="loadCsvBtn">Cargar</button>
+        </div>
+    
+        <div class="mensaje" id="mensaje"></div>
+           
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>Dataset Original</th>
+                <th>Dataset Ordenado</th>
+                <th>Tiempo de Ejecución</th>
+                <th>Uso de Memoria</th>
+                <th>Comparaciones</th>
+                <th>Intercambios</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><div class="scroll-vertical" id="originalData"></div></td>
+                <td><div class="scroll-vertical" id="sortedData"></div></td>
+                <td id="executionTime"></td>
+                <td id="memoryUsage"></td>
+                <td id="comparisons"></td>
+                <td id="swaps"></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <script src="algorithms.js"></script>
+    <script src="dropdownMenu.js"></script>
+  </body>
